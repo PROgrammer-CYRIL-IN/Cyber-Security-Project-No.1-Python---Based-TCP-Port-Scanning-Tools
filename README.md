@@ -1,0 +1,2 @@
+# Cyber-Security-Project-No.1-Python---Based-TCP-Port-Scanning-Tools
+his project demonstrates the development of a simple TCP port scanner using Python socket programming. A port scanner checks selected TCP ports on a target computer to determine whether a service is accepting connections. The tool accepts a target IP address or hostname and a port range, then attempts a TCP connection to each selected port.
